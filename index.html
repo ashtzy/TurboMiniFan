@@ -1,55 +1,117 @@
 <!doctype html>
 <html lang="ms">
-  <head><meta name="google-site-verification" content="XdW1SMZU240TCLy20_aJf1MOS8eQpcLETr7Thj3iWng" />
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-site-verification" content="XdW1SMZU240TCLy20_aJf1MOS8eQpcLETr7Thj3iWng" />
     <title>Turbo Mini Fan by Amir — Kipas Mini Turbo RM20</title>
     <meta
       name="description"
-      content="Turbo Mini Fan by Amir — kipas mini turbo USB Type-C, harga rata RM20 seunit, ketahanan sekitar 1 jam 15 minit. Tempah terus via WhatsApp 018-3565166."
+      content="Turbo Mini Fan by Amir — kipas mini turbo USB Type-C, harga rata RM20 seunit, ketahanan sekitar 1 jam 15 minit. COD sekitar Kuantan atau Pos J&T. Tempah terus via WhatsApp 018-3565166."
+    />
+    <meta property="og:type" content="product" />
+    <meta property="og:title" content="Turbo Mini Fan by Amir — Kipas Mini Turbo RM20" />
+    <meta
+      property="og:description"
+      content="Harga rata RM20 seunit, port USB Type-C, ketahanan ~1 jam 15 minit. Direct order WhatsApp 018-3565166."
     />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "Turbo Mini Fan by Amir",
-        "brand": { "@type": "Brand", "name": "Turbo Mini Fan by Amir" },
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "MYR",
-          "price": "20",
-          "availability": "https://schema.org/InStock"
-        }
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "name": "Turbo Mini Fan by Amir",
+            "telephone": "+60183565166",
+            "areaServed": ["Kuantan", "Pahang", "Malaysia"],
+            "priceRange": "RM20"
+          },
+          {
+            "@type": "Product",
+            "name": "Turbo Mini Fan by Amir",
+            "brand": { "@type": "Brand", "name": "Turbo Mini Fan by Amir" },
+            "description": "Kipas mini turbo mudah alih dengan pengecasan USB Type-C dan ketahanan sekitar 1 jam 15 minit.",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "MYR",
+              "price": "20",
+              "availability": "https://schema.org/InStock"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Berapa harga Turbo Mini Fan by Amir?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Harga rata RM20 seunit."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Port pengecasan guna apa?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "USB Type-C."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Berapa lama bateri boleh bertahan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sekitar 1 jam 15 minit, bergantung pada tahap kelajuan kipas yang digunakan."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Macam mana cara tempahan dan penghantaran?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "COD berhampiran (RM0), COD Taman Guru - Taman Tas (RM5), atau Pos J&T (RM10). Tempah terus ke WhatsApp 018-3565166."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
     <style>
       :root {
         --bg: #0b1020;
         --card: #121a33;
+        --card-2: #172242;
         --text: #eef3ff;
         --muted: #a7b4d6;
         --accent: #38bdf8;
         --wa: #22c55e;
-        --border: rgba(255, 255, 255, 0.1);
+        --border: rgba(255, 255, 255, 0.11);
       }
       * { box-sizing: border-box; margin: 0; padding: 0; }
+      html { scroll-behavior: smooth; }
       body {
         font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-        background: var(--bg);
+        background: radial-gradient(circle at top, #152247 0%, var(--bg) 55%);
         color: var(--text);
         line-height: 1.6;
-        padding-bottom: 88px;
+        padding-bottom: 92px;
       }
-      .wrap { max-width: 820px; margin: 0 auto; padding: 20px; }
+      .wrap { max-width: 900px; margin: 0 auto; padding: 20px; }
       header {
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
         justify-content: space-between;
         gap: 12px;
-        padding: 12px 0 24px;
+        padding: 12px 0 22px;
         border-bottom: 1px solid var(--border);
       }
-      .brand { font-weight: 800; font-size: 1.15rem; }
+      .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.2px; }
+      .nav-links { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+      .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+      .nav-links a:hover { color: var(--text); }
       .btn {
         display: inline-block;
         padding: 12px 18px;
@@ -58,25 +120,65 @@
         font-weight: 700;
         cursor: pointer;
         border: 0;
+        font-size: 0.95rem;
       }
       .btn-wa { background: var(--wa); color: #052e16; }
-      .hero { padding: 36px 0 24px; }
+      .btn-ghost {
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+      .hero { padding: 34px 0 22px; }
       .badge {
         display: inline-block;
         font-size: 0.85rem;
         color: var(--accent);
-        background: rgba(56, 189, 248, 0.12);
+        background: rgba(56, 189, 248, 0.14);
         padding: 6px 12px;
         border-radius: 999px;
         margin-bottom: 14px;
       }
-      h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.15; margin-bottom: 12px; }
-      .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 20px; }
+      h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.14; margin-bottom: 12px; }
+      .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 20px; max-width: 68ch; }
+      .hero-visual {
+        background: linear-gradient(135deg, var(--card-2), var(--card));
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 24px;
+        margin: 18px 0 22px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 16px;
+        align-items: center;
+      }
+      .turbine-box {
+        height: 150px;
+        border-radius: 16px;
+        background: radial-gradient(circle, rgba(56, 189, 248, 0.25) 0%, rgba(11, 16, 32, 0.9) 72%);
+        border: 1px solid rgba(56, 189, 248, 0.35);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 12px;
+      }
+      .turbine-ring {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        border: 4px dashed var(--accent);
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        color: var(--text);
+        margin-bottom: 8px;
+      }
       .grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
         gap: 14px;
-        margin: 22px 0;
+        margin: 20px 0;
       }
       .card {
         background: var(--card);
@@ -87,14 +189,16 @@
       .card h2, .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
       .card p { color: var(--muted); font-size: 0.95rem; }
       .price { font-size: 2rem; font-weight: 800; color: var(--accent); }
+      .section-title { font-size: 1.35rem; margin: 28px 0 12px; }
       .order-box {
         background: var(--card);
         border: 1px solid var(--border);
         border-radius: 18px;
         padding: 22px;
-        margin-top: 24px;
+        margin-top: 12px;
       }
       .row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; align-items: center; }
+      label { display: flex; flex-direction: column; gap: 6px; font-size: 0.92rem; color: var(--muted); }
       input, select {
         background: var(--bg);
         color: var(--text);
@@ -112,10 +216,21 @@
       }
       .faq summary { cursor: pointer; font-weight: 700; }
       .faq p { color: var(--muted); margin-top: 8px; }
+      footer {
+        margin-top: 34px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.9rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+      }
       .sticky-bar {
         position: fixed;
         left: 0; right: 0; bottom: 0;
-        background: rgba(11, 16, 32, 0.95);
+        background: rgba(11, 16, 32, 0.96);
         border-top: 1px solid var(--border);
         padding: 12px 18px;
         display: flex;
@@ -129,9 +244,15 @@
     <div class="wrap">
       <header>
         <div class="brand">Turbo Mini Fan by Amir</div>
-        <a class="btn btn-wa" href="https://wa.me/60183565166?text=Hai%20Amir%2C%20saya%20nak%20order%20Turbo%20Mini%20Fan%20(RM20)." target="_blank" rel="noopener">
-          Order WhatsApp
-        </a>
+        <nav class="nav-links" aria-label="Navigasi utama">
+          <a href="#spesifikasi">Spesifikasi</a>
+          <a href="#penghantaran">COD &amp; Pos</a>
+          <a href="#order">Order</a>
+          <a href="#faq">FAQ</a>
+          <a class="btn btn-wa" href="https://wa.me/60183565166?text=Hai%20Amir%2C%20saya%20nak%20order%20Turbo%20Mini%20Fan%20(RM20)." target="_blank" rel="noopener">
+            Order WhatsApp
+          </a>
+        </nav>
       </header>
 
       <section class="hero">
@@ -139,13 +260,32 @@
         <h1>Angin Padu, Saiz Poket, Terus Order dengan Amir.</h1>
         <p class="lead">
           Sesuai untuk ke kelas, kerja, lepak luar atau perjalanan. Ketahanan sekitar <strong>1 jam 15 minit</strong>
-          (bergantung pada kelajuan kipas).
+          (bergantung pada kelajuan kipas). Tiada diskaun tersembunyi — terus tempah dengan Amir.
         </p>
 
-        <div class="grid">
+        <div class="hero-visual">
+          <div class="turbine-box">
+            <div class="turbine-ring">TURBO</div>
+            <strong style="font-size: 0.95rem;">Aliran Udara Fokus</strong>
+            <span style="font-size: 0.85rem; color: var(--muted);">Kompak &amp; mudah dibawa</span>
+          </div>
+          <div>
+            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">Ringkasan Produk</h2>
+            <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 12px;">
+              Direka untuk kegunaan harian ringkas. Cas semula guna <strong>USB Type-C</strong> dan urus tempahan terus
+              ke <strong>018-3565166</strong>.
+            </p>
+            <div class="row" style="margin-top: 0;">
+              <a class="btn btn-wa" href="#order">Kira &amp; Order Sekarang</a>
+              <a class="btn btn-ghost" href="#faq">Lihat FAQ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid" id="spesifikasi">
           <div class="card">
             <div class="price">RM20</div>
-            <p>Harga tetap seunit tanpa diskaun tersembunyi.</p>
+            <p>Harga tetap seunit tanpa pakej diskaun tersembunyi.</p>
           </div>
           <div class="card">
             <h2>USB Type-C</h2>
@@ -158,33 +298,53 @@
         </div>
       </section>
 
+      <section id="penghantaran">
+        <h2 class="section-title">COD &amp; Penghantaran</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>COD Berhampiran — RM0</h3>
+            <p>Kawasan berhampiran kolej atau kediaman (ikut jadual Amir).</p>
+          </div>
+          <div class="card">
+            <h3>COD Taman Guru – Taman Tas — RM5</h3>
+            <p>Penghantaran sekitar Kuantan mengikut slot yang dipersetujui.</p>
+          </div>
+          <div class="card">
+            <h3>Pos J&amp;T — RM10</h3>
+            <p>Penghantaran ke seluruh Malaysia dengan rujukan tracking.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="order-box" id="order">
         <h2>Kalkulator Tempahan Terus</h2>
-        <p class="lead" style="margin-bottom: 8px;">Pilih kuantiti dan kaedah penghantaran, kemudian hantar terus ke <strong>018-3565166</strong>.</p>
+        <p class="lead" style="margin-bottom: 8px;">
+          Pilih kuantiti dan kaedah penghantaran, kemudian hantar terus ke <strong>018-3565166</strong>.
+        </p>
         <div class="row">
           <label>
-            Kuantiti:
-            <input id="qty" type="number" min="1" value="1" style="width: 90px;" />
+            Kuantiti
+            <input id="qty" type="number" min="1" value="1" style="width: 110px;" />
           </label>
           <label>
-            Penghantaran:
+            Penghantaran
             <select id="delivery">
-              <option value="COD Berhampiran (RM0)">COD Berhampiran (RM0)</option>
-              <option value="COD Taman Guru - Taman Tas (RM5)">COD Taman Guru - Taman Tas (RM5)</option>
-              <option value="Pos J&T (RM10)">Pos J&T (RM10)</option>
+              <option value="COD Berhampiran (RM0)" data-fee="0">COD Berhampiran (RM0)</option>
+              <option value="COD Taman Guru - Taman Tas (RM5)" data-fee="5">COD Taman Guru - Taman Tas (RM5)</option>
+              <option value="Pos J&T (RM10)" data-fee="10">Pos J&T (RM10)</option>
             </select>
           </label>
         </div>
         <div class="row">
-          <strong id="totalText">Jumlah Kipas: RM20</strong>
+          <strong id="totalText">Jumlah: RM20 (Kipas RM20 + Cas RM0)</strong>
           <a id="waSubmit" class="btn btn-wa" href="https://wa.me/60183565166" target="_blank" rel="noopener">
             Hantar Order ke 018-3565166
           </a>
         </div>
       </section>
 
-      <section class="faq" style="margin-top: 28px;">
-        <h2 style="margin-bottom: 12px;">Soalan Lazim (FAQ)</h2>
+      <section class="faq" id="faq" style="margin-top: 28px;">
+        <h2 class="section-title">Soalan Lazim (FAQ)</h2>
         <details>
           <summary>Port pengecasan guna apa?</summary>
           <p>USB Type-C.</p>
@@ -194,10 +354,19 @@
           <p>Sekitar 1 jam 15 minit, bergantung pada tahap kelajuan kipas yang digunakan.</p>
         </details>
         <details>
+          <summary>Ada diskaun borong atau harga berbeza?</summary>
+          <p>Harga ditetapkan pada RM20 seunit. Kos penghantaran bergantung pada pilihan COD atau Pos J&amp;T.</p>
+        </details>
+        <details>
           <summary>Macam mana nak tempah?</summary>
           <p>Klik butang WhatsApp untuk terus berhubung dengan Amir di 018-3565166.</p>
         </details>
       </section>
+
+      <footer>
+        <div><strong>Turbo Mini Fan by Amir</strong> • WhatsApp: 018-3565166</div>
+        <div>Harga rata RM20/unit • USB Type-C</div>
+      </footer>
     </div>
 
     <div class="sticky-bar">
@@ -219,10 +388,12 @@
 
       function updateOrder() {
         const qty = Math.max(1, parseInt(qtyEl.value || "1", 10));
+        const fee = parseInt(delEl.selectedOptions[0].dataset.fee || "0", 10);
         const itemTotal = qty * 20;
-        totalEl.textContent = `Jumlah Kipas: RM${itemTotal}`;
+        const grandTotal = itemTotal + fee;
+        totalEl.textContent = `Jumlah: RM${grandTotal} (Kipas RM${itemTotal} + Cas RM${fee})`;
         const msg = encodeURIComponent(
-          `Hai Amir, saya nak order Turbo Mini Fan by Amir.\nKuantiti: ${qty} unit (RM${itemTotal})\nPenghantaran: ${delEl.value}`
+          `Hai Amir, saya nak order Turbo Mini Fan by Amir.\nKuantiti: ${qty} unit (RM${itemTotal})\nPenghantaran: ${delEl.value}\nJumlah Anggaran: RM${grandTotal}`
         );
         waSubmit.href = `https://wa.me/${PHONE}?text=${msg}`;
       }
